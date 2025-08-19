@@ -177,7 +177,6 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Test backend API endpoints"
     - "Test frontend component rendering and navigation"
     - "Test quick actions functionality"
   stuck_tasks: []
